@@ -39,7 +39,7 @@ All bug reports and feature tasks follow a structured status transition across t
        ├──────────────────────────────┐
        │                              │
        ▼ (Fails verification)         ▼ (Passes verification)
-[ Ready ]                      [ Done ]
+[ In Progress ]                      [ Done ]
   - Add reproducible comment     - Document test evidence (logs/screenshots)
   - Reassign to author           - Approve PR / Move issue to Done
 ```
@@ -47,7 +47,7 @@ All bug reports and feature tasks follow a structured status transition across t
 ### Transition Guidelines:
 1. **Developer Handoff:** When development is complete, the author links the Pull Request to the issue and transitions the card from `In Progress` to `In Review`. Developers must never close issues directly without QA sign-off.
 2. **QA Verification:** A QA engineer pulls the latest branch or navigates to the active Amplify live preview URL to perform regression checks and target verifications.
-3. **If Verification Fails:** Transition the issue to `Ready`, reassign the issue to the developer, and leave a comment outlining:
+3. **If Verification Fails:** Transition the issue to `In Progress`, reassign the issue to the developer, and leave a comment outlining:
    - Reproduction steps
    - Expected behavior vs. actual behavior
    - Environment / commit hash tested
