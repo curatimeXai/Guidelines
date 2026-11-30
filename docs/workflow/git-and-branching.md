@@ -14,7 +14,7 @@ Always branch off `main`/`master` (or the repository's designated default branch
 | Prefix | Commit Type | Purpose | Example |
 | :--- | :--- | :--- | :--- |
 | `feature/` | `feat:` | New feature or functional enhancement | `feature/#182-new-login-ui` |
-| `fix/` | `fix:` | Bug fixes and defect corrections | `bugfix/#183-sqlite-crash` |
+| `fix/` | `fix:` | Bug fixes and defect corrections | `fix/#183-sqlite-crash` |
 | `docs/` | `docs:` | Documentation updates only | `docs/#184-qa-test-strategy` |
 | `refactor/` | `refactor:` | Code restructuring without feature changes | `refactor/#190-auth-service` |
 | `style/` | `style:` | CSS, styling, or UI adjustments | `style/#195-button-spacing` |
