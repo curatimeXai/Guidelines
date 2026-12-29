@@ -10,11 +10,11 @@
 The company logo is available in two versions: with the company name and slogan, and as a standalone icon/mark.
 
 * **Logo with company name:**
-  ![Logo with name and slogan](images/logo-full.svg)
+  ![Logo with name and slogan](images/MLThrive_Logo_with_company_name.svg)
 * **Logo with company name & slogan:**
-  ![Logo with name and slogan](images/logo-full.svg)
+  ![Logo with name and slogan](images/MLThrive_Logo_with_slogan.svg)
 * **Logo mark (without text):**
-  ![Logo mark](images/logo-icon.svg)
+  ![Logo mark](images/MLThrive_Logo_mark.svg)
 
 **Logo Font:** `Outfit`
 
