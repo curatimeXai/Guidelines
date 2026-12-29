@@ -9,6 +9,8 @@
 ### Company logo
 The company logo is available in two versions: with the company name and slogan, and as a standalone icon/mark.
 
+* **Logo with company name:**
+  ![Logo with name and slogan](images/logo-full.svg)
 * **Logo with company name & slogan:**
   ![Logo with name and slogan](images/logo-full.svg)
 * **Logo mark (without text):**
@@ -20,7 +22,9 @@ The company logo is available in two versions: with the company name and slogan,
 
 ### University logo
 
-[University logo](images/logoHigh.svg)
+![Johannes Gutenberg University logo](images/logoHigh.svg)
+
+<br>
 
 ## 🔤 Font
 
